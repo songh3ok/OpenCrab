@@ -1,5 +1,5 @@
 import Link from 'next/link'
-import NetworkCanvas from '@/components/NetworkCanvas'
+import NetworkCanvas from '../components/NetworkCanvas'
 
 const FEATURES = [
   {
